@@ -45,7 +45,7 @@ for in_file in "${in_files[@]}"; do
     fi
 
     echo "Running $executable ${args[*]} < $in_file > $out_file"
-    "$executable" "${args[@]}" < "$in_file" > "$out_file"
+    "$executable" "${args[@]}" < "$in_file" > "$out_file" 2>&1
 done
 
 echo "Done. Processed ${#in_files[@]} file(s)."

@@ -36,7 +36,7 @@ for in_file in "${in_files[@]}"; do
     out_file="$folder${base_name}.out"
 
     echo "Running $executable < $in_file > $out_file"
-    "$executable" < "$in_file" > "$out_file"
+    "$executable" < "$in_file" > "$out_file" 2>&1
 done
 
 echo "Done. Processed ${#in_files[@]} file(s)."

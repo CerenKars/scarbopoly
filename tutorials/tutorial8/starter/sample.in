@@ -1,0 +1,20 @@
+circle 3
+rect 2 3
+square 4
+rect 4 4
+circle 3
+eq 2 3
+eq 0 4
+eq 0 1
+radius 0
+radius 2
+shapes
+seti 0 40
+seti 1 2
+add 0 1 2
+sets 3 foo
+sets 4 bar
+add 3 4 3
+add 0 3 4
+vals
+q

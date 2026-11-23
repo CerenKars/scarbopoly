@@ -1,0 +1,18 @@
+Equal: yes
+Equal: yes
+Equal: no
+Radius: 3
+Not a circle
+Shapes: 5
+0: Circle(r=3)
+1: Rectangle(2x3)
+2: Square(s=4)
+3: Rectangle(4x4)
+4: Circle(r=3)
+Error: cannot add
+Values:
+0: 40
+1: 2
+2: 42
+3: "foobar"
+4: "bar"
